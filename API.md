@@ -43,7 +43,7 @@
 {
 }
 
-### Address[DEL]
+### Address[DELETE]
 + endereço: /local/id
     + body:
 
@@ -88,7 +88,7 @@
 {
 }
 
-### citezen[DEL]
+### citezen[DELETE]
 + endereço: /cidadao/KEY
     + body:
 
@@ -143,7 +143,7 @@
 {
 }
 
-### scheduling[DEL]
+### scheduling[DELETE]
 + endereço: /agendamento/KEY
     + body:
 
